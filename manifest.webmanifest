@@ -1,1 +1,1 @@
-{"name":"アポ録音","short_name":"アポ録音","start_url":"/apo-recorder/","scope":"/apo-recorder/","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","lang":"ja","icons":[{"src":"/apo-recorder/icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"アポ録音","short_name":"アポ録音","start_url":"/","scope":"/","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","lang":"ja","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml"}]}
